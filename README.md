@@ -1,2 +1,2 @@
 # Click Clack Nails
-Dyl's Nail Shop for selling and displaying gorgeous nails.
+August's Nail Shop for selling and displaying gorgeous nails.
