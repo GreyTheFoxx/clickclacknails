@@ -1,64 +1,131 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Gallery</title>
+    <title>Click Clack Nails</title>
+    <link rel="icon" href="bunny_logo.png">
     <style>
-      .header {
+      body {
+        background-image: url('purple-gingham-pattern.jpg');
+        color: #73608A;
+        font-size: 28px;
+        line-height: 1.5;
+        margin: 0 auto;
+        max-width: 1000px;
+        }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         background-color: #AEDB9F;
         color: #6B8A60;
-        padding: 5px;
-        width: 100%
-        }
-      body {
-        background-color: #bbaed9;
-        color: #73608A;
-        max-width: 1000px;
         margin: 0 auto;
+        max-width: 1000px;
+        font-size: 32px;
+        padding: 20px;
+        overflow: hidden;
         }
-      .footer {
+      #logo img {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      nav {
+        float: right;
+      }
+      .nav-links {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+      }
+      .nav-links li {
+        display: inline-block;
+        margin-left: 20px;
+      }
+      .main {
+        background-color: #BBAED9;
+        color: #73608A;
+        margin: 0 auto;
+        max-width: 1000px;
+        padding: 30px;
+        display: grid;
+        }
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         background-color: #F3ECE6;
-        color: #AEDB9F;
-        width: 100%
+        color: #6B8A60;
+        margin: 0 auto;
+        max-width: 1000px;
+        padding: 30px;
         }
       a {
         color: #6B8A60;
+        text-decoration: none;
         }
       a:hover {
         color: #73608A;
         }
+      .button {
+        background-color: #AEDB9F;
+        color: #6B8A60; 
+        outline: none !important;
+        padding: 15px 32px;
+        margin: 20px;
+        font-size: 28px;
+        gap: 12px;
+        }
+      th {
+        text-align: center;
+        vertical-align: center;
+      }
+      td {
+        vertical-align: middle;
+      }
+      img {
+        margin: 10px;
+        padding: 10x;
+        max-height: 100%;
+        max-width: 100%;
+      }
+      
     </style>
   </head>
 
   <body>
-    <div class = "header", align = "center">
-      <table> 
-        <tr>
-          <th>
-            {Logo Here}
-            <a href="https://greythefoxx.github.io/clickclacknails/"> Home | </a>
-            <a href="https://greythefoxx.github.io/clickclacknails/instructions"> How-To | </a>
-            <a href="https://greythefoxx.github.io/clickclacknails/gallery"> Gallery | </a>
-            <a href="https://greythefoxx.github.io/clickclacknails/aboutme"> About Me </a>
-          </th>
-        </tr>
-      </table>
-    </div>
-    
+    <header>
+      <div id = "logo">
+        <img src = "bunny_logo.png" alt = "Bunny Logo" width = "50" height = "50" id="top">
+      </div>
+      <!-- Navigation Menu -->
+      <nav>
+        <ul class="nav-links">
+          <li> <a href="https://greythefoxx.github.io/clickclacknails/shop" class="button">Shop</a> </li>
+          <li> <a href="https://greythefoxx.github.io/clickclacknails/gallery" class="button">Gallery</a> </li>
+          <li> <a href="https://greythefoxx.github.io/clickclacknails/aboutme" class="button">About Me</a> </li>
+          <li> <a href="https://greythefoxx.github.io/clickclacknails/instructions" class="button">How-To</a> </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Image area -->
     <p>Welcome to the gallery. This page is still a work in progress. Check in soon!</p>
 
-     <div class = "footer", align = "center">
-      <table>
-        <tr>
-          <th>
-            {Logo Here}
-            <a href="https://greythefoxx.github.io/clickclacknails/"> Home | </a>
-            <a href="https://greythefoxx.github.io/clickclacknails/instructions"> How-To | </a>
-            <a href="https://greythefoxx.github.io/clickclacknails/gallery"> Gallery | </a>
-            <a href="https://greythefoxx.github.io/clickclacknails/aboutme"> About Me </a>
-            Contact me at: example@email.com
-          </th>
-        </tr>
-      </table>
-    </div>
+    <!-- footer -->
+    <footer>
+      <section>
+        <p><img src = "bunny_logo.png" alt = "Bunny Logo" width = "50" height = "50"></p>
+        <p><a href="#top">Back to top</a></p>
+      </section>
+      
+      <section>
+        <p><dl>Contact me!
+        <dt>Email: Dylsnailshop@gmail.com</dt>
+        <dt><a href="https://www.tiktok.com/@Dylsnailshop">TikTok</a></dt>
+        <dt><a href="https://www.instagram.com/Dylsnailshop">Instagram</a></dt>
+        </dl></p>
+      </section>
+    </footer>
+    
   </body>
 </html>
